@@ -5,8 +5,8 @@
     "description": "Українська мова тепер в грі!",
     "dependencies": [
         "bbepis-BepInExPack-5.4.2113",
-        "RiskofThunder-R2API_Core-5.0.10",
-        "RiskofThunder-R2API_Language-1.0.0",
+        "RiskofThunder-R2API_Core-5.3.0",
+        "RiskofThunder-R2API_Language-1.1.0",
         "RiskofThunder-HookGenPatcher-1.2.3"
     ]
 }
