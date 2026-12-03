@@ -11,9 +11,9 @@ public class WolfoQoL
         On.RoR2.Language.SetCurrentLanguage += UpdateBoostedNameTokens;
     }
 
-    public static void UpdateBoostedNameTokens(On.RoR2.Language.orig_SetCurrentLanguage orig, string newLanguage)
+    public static void UpdateBoostedNameTokens(On.RoR2.Language.orig_SetCurrentLanguage orig, string newLanguage, bool forceUnloadCurrent)
     {
-        orig(newLanguage);
+        orig(newLanguage, forceUnloadCurrent);
         Dictionary<string, Gender> chefTokens = new();
         chefTokens.Add("CHEF_PRIMARY_NAME", Gender.Neu);
         chefTokens.Add("CHEF_SECONDARY_NAME", Gender.Neu);
