@@ -14,12 +14,14 @@ public class WolfoQoL
     public static void UpdateBoostedNameTokens(On.RoR2.Language.orig_SetCurrentLanguage orig, string newLanguage, bool forceUnloadCurrent)
     {
         orig(newLanguage, forceUnloadCurrent);
-        Dictionary<string, Gender> chefTokens = new();
-        chefTokens.Add("CHEF_PRIMARY_NAME", Gender.Neu);
-        chefTokens.Add("CHEF_SECONDARY_NAME", Gender.Neu);
-        chefTokens.Add("CHEF_SECONDARY_ALT_NAME", Gender.Fem);
-        chefTokens.Add("CHEF_UTILITY_NAME", Gender.Neu);
-        chefTokens.Add("CHEF_UTILITY_ALT_NAME", Gender.Default);
+        Dictionary<string, Gender> chefTokens = new()
+        {
+            { "CHEF_PRIMARY_NAME", Gender.Neu },
+            { "CHEF_SECONDARY_NAME", Gender.Neu },
+            { "CHEF_SECONDARY_ALT_NAME", Gender.Fem },
+            { "CHEF_UTILITY_NAME", Gender.Neu },
+            { "CHEF_UTILITY_ALT_NAME", Gender.Default }
+        };
 
         foreach (var token in chefTokens)
         {
@@ -29,11 +31,13 @@ public class WolfoQoL
             LanguageAPI.AddOverlay(token.Key + "_B", text);
         }
 
-        Dictionary<string, Gender> fiendTokens = new();
-        fiendTokens.Add("VOIDSURVIVOR_PRIMARY_NAME", Gender.Neu);
-        fiendTokens.Add("VOIDSURVIVOR_SECONDARY_NAME", Gender.Fem);
-        fiendTokens.Add("VOIDSURVIVOR_UTILITY_NAME", Gender.Default);
-        fiendTokens.Add("VOIDSURVIVOR_SPECIAL_NAME", Gender.Neu);
+        Dictionary<string, Gender> fiendTokens = new()
+        {
+            { "VOIDSURVIVOR_PRIMARY_NAME", Gender.Neu },
+            { "VOIDSURVIVOR_SECONDARY_NAME", Gender.Fem },
+            { "VOIDSURVIVOR_UTILITY_NAME", Gender.Default },
+            { "VOIDSURVIVOR_SPECIAL_NAME", Gender.Neu }
+        };
 
         foreach (var token in fiendTokens)
         {
