@@ -15,7 +15,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Remove="RussianFont.russianfont" />
     <None Remove="ukrainianfont" />
     <None Remove="UkrainianFont.asset" />
   </ItemGroup>
@@ -31,6 +30,11 @@
     <PackageReference Include="R2API.Core" Version="5.0.4" />
     <PackageReference Include="R2API.Language" Version="1.0.0" />
     <PackageReference Include="UnityEngine.Modules" Version="6000.0.19" IncludeAssets="compile" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="MMHOOK_RoR2">
+      <HintPath>libs/MMHOOK_RoR2.dll</HintPath>
+    </Reference>
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework.TrimEnd(`0123456789`))' == 'net'">
