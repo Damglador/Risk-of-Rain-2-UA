@@ -1,12 +1,15 @@
 ManifestFileVersion: 0
-CRC: 1051516356
+CRC: 3964501594
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: a8c1268b7c8ed8cb9000710a2a216bb1
+    Hash: cc81ae4d59236dbf62f5d3c839721f1d
   TypeTreeHash:
     serializedVersion: 2
     Hash: cd2ce5d3fdd560e91e83cbea97e6d53a
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: cc81ae4d59236dbf62f5d3c839721f1d
 HashAppended: 0
 ClassTypes:
 - Class: 21
@@ -41,7 +44,9 @@ SerializeReferenceClassIdentifiers:
 - AssemblyName: UnityEngine.TextCoreFontEngineModule
   ClassName: UnityEngine.TextCore.GlyphRect
 Assets:
+- Assets/SquaresBold+Ukrainian.asset
 - Assets/BOMBARD+Ukrainian.hologram.mat
+- Assets/SquaresBold+Ukrainian.HUD.mat
 - Assets/BOMBARD+Ukrainian.asset
 - Assets/BOMBARD+Ukrainian.dropshadow.mat
 Dependencies: []
